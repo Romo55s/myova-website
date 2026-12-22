@@ -1,0 +1,466 @@
+@media (max-width: 1150px) {
+  :root {
+    --gutter: 5vw;
+  }
+  .actions {
+    gap: 20px;
+    font-size: 0.92rem;
+  }
+  .actions .button {
+    padding: 14px 18px;
+    gap: 10px;
+    min-height: 54px;
+  }
+  .bar .button:not(.compact) {
+    padding-inline: 18px;
+  }
+  .split,
+  .faq {
+    gap: 6%;
+  }
+  .info a {
+    padding-inline: 20px;
+  }
+  .note {
+    right: -8%;
+    font-size: 2vw;
+  }
+}
+@media (max-width: 990px) {
+  .features9-layout {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: 34px;
+  }
+  .features9-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .features9-tab {
+    min-height: 84px;
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+  }
+  .features9-tab-icon {
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+  }
+  .features9-tab-icon > span,
+  .features9-tab-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .location-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .location-copy,
+  .location-facts {
+    grid-column: 1 / -1;
+  }
+  :root {
+    --head: 78px;
+    --space: 72px;
+  }
+  .bar > nav,
+  .bar > .button-magnet:not(.compact-magnet) {
+    display: none;
+  }
+  .bar > .compact-magnet {
+    display: flex;
+    margin-left: auto;
+  }
+  .bar .button.compact {
+    min-height: 44px;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+  .menu {
+    display: flex;
+    margin-right: -10px;
+  }
+  .logo {
+    width: 140px;
+  }
+  .bar {
+    gap: 16px;
+  }
+  .info a {
+    font-size: 0.92rem;
+  }
+  .info a svg:last-child {
+    display: none;
+  }
+  .info a:nth-child(2) {
+    font-size: 0.84rem;
+  }
+  .intro {
+    font-size: 1rem;
+    max-width: 93%;
+  }
+  .service-list summary {
+    font-size: 1.4rem;
+    gap: 10px;
+  }
+  .portrait img {
+    height: 122%;
+    top: 6%;
+  }
+  .note {
+    top: 16%;
+    right: 0;
+    font-size: 2.25vw;
+  }
+  .actions {
+    gap: 14px;
+    font-size: 0.86rem;
+  }
+  .actions .button {
+    min-height: 48px;
+    padding: 12px 15px;
+  }
+  h1 {
+    margin-block: 22px;
+  }
+  .faq {
+    grid-template-columns: 38% 1fr;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --gutter: 6vw;
+    --space: 64px;
+    --head: 74px;
+  }
+  .bar {
+    gap: 6px;
+  }
+  .logo {
+    width: clamp(112px, 31vw, 142px);
+  }
+  .hero-main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .lead {
+    padding: 36px 0 0;
+  }
+  .intro {
+    max-width: 28em;
+  }
+  h1 {
+    font-size: min(11.55vw, 76px);
+    margin: 22px 0 18px;
+  }
+  .actions {
+    margin-top: 24px;
+    gap: 18px;
+  }
+  .portrait {
+    align-self: center;
+    width: min(100%, 460px);
+    height: min(93vw, 480px);
+    margin-top: 22px;
+  }
+  .portrait img {
+    top: -6%;
+    height: 139%;
+  }
+  .disc {
+    width: 88%;
+    left: 6%;
+    bottom: -8%;
+  }
+  .note {
+    font-size: min(5vw, 25px);
+    right: 0;
+    top: 19%;
+    max-width: 29%;
+    text-align: center;
+  }
+  .note svg {
+    width: 48px;
+    margin: 4px 0 0 10px;
+  }
+  .contours {
+    height: 50%;
+    top: auto;
+    width: 155%;
+    left: -36%;
+  }
+  .info .wrap {
+    display: flex;
+    flex-direction: column;
+    padding-block: 6px;
+  }
+  .info a,
+  .info a:nth-child(2) {
+    width: auto;
+    flex-basis: clamp(290px, 82vw, 420px);
+    font-size: 1rem;
+    min-height: 0;
+    padding: 18px 0;
+    gap: 20px;
+  }
+  .info a svg:last-child {
+    display: block;
+  }
+  .info small,
+  .info a:nth-child(2) small {
+    font-size: 0.68rem;
+    margin-bottom: 4px;
+  }
+
+  .split,
+  .services .split,
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .features9-intro {
+    margin-top: 16px;
+  }
+  .features9-intro h2 {
+    max-width: 18ch;
+  }
+  .features9-intro > p:last-child {
+    margin-top: 14px;
+  }
+  .features9-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .features9-content {
+    order: 1;
+  }
+  .features9-visual {
+    order: 2;
+  }
+  .features9-art {
+    width: min(72%, 310px);
+    margin-inline: auto;
+    aspect-ratio: 1.15;
+  }
+  .features9-orbit {
+    border-width: min(8vw, 32px);
+  }
+  .features9-tabs {
+    gap: 8px;
+  }
+  .features9-tab {
+    min-height: 70px;
+    gap: 10px;
+    padding: 10px;
+    font-size: 0.82rem;
+  }
+  .features9-tab-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+  .features9-tab-icon > span,
+  .features9-tab-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+  .features9-panel {
+    min-height: 0;
+    padding-top: 4px;
+  }
+  .features9-panel ul {
+    grid-template-columns: 1fr;
+  }
+  .features9-cta {
+    margin-top: 10px;
+  }
+  .location-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .location-facts {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-top: 0;
+  }
+  .location-media {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .location-map {
+    aspect-ratio: 1.2;
+  }
+  .location .location-photo {
+    aspect-ratio: 1.65;
+  }
+  .bio .feature {
+    grid-row: 2;
+    max-width: 460px;
+  }
+  .copy p,
+  address,
+  details p,
+  .faq details p {
+    font-size: 1rem;
+  }
+  h2,
+  .service-title h2 {
+    font-size: clamp(2.3rem, 9.5vw, 3.4rem);
+  }
+  .service-title {
+    position: relative;
+    top: 0;
+  }
+  .runner {
+    width: min(65%, 270px);
+    margin: 28px auto 0;
+  }
+  .runner:before {
+    border-width: min(8vw, 34px);
+  }
+  .service-list summary {
+    font-size: clamp(1.23rem, 5.35vw, 1.6rem);
+    padding: 20px 0;
+  }
+  .service-list summary span {
+    margin: 0;
+    font-size: 0.72rem;
+  }
+  .service-list ul {
+    padding-left: 25px;
+  }
+  .space {
+    padding-block: 48px;
+  }
+  .consultorio {
+    padding-block: 48px;
+  }
+  .consultorio-heading {
+    display: block;
+  }
+  .consultorio-heading h2 {
+    font-size: clamp(2.3rem, 9.5vw, 3.4rem);
+  }
+  .consultorio-heading > p {
+    margin-top: 16px;
+  }
+  .consultorio-strip {
+    height: 390px;
+    margin-top: 16px;
+  }
+  .space-carousel-stage {
+    height: 390px;
+  }
+  .space-carousel-stage .gradient-carousel {
+    overflow: visible;
+  }
+  .reel-dialog {
+    width: min(calc(100vw - 24px), 460px);
+    padding: 12px;
+  }
+  .space-gallery-note {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 7px 10px;
+    margin-top: 14px;
+    font-size: 0.72rem;
+  }
+  .space-static-gallery {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  figure button svg {
+    width: 32px;
+    height: 32px;
+    right: 8px;
+    bottom: 8px;
+    padding: 8px;
+  }
+  figcaption {
+    font-size: 0.84rem;
+    margin-top: 10px;
+  }
+  dl {
+    margin-top: 32px;
+  }
+  summary,
+  .faq summary {
+    padding: 20px 0;
+    font-size: 1rem;
+  }
+
+  footer {
+    grid-template-columns: 1fr auto;
+    gap: 24px;
+    padding-block: 48px;
+  }
+  footer > .icon {
+    grid-area: 1/2;
+    justify-self: end;
+  }
+  footer > nav,
+  footer > div:last-of-type {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 370px) {
+  .actions {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .bar .button.compact {
+    font-size: 0.8rem;
+    gap: 4px;
+    padding-inline: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .effect {
+    display: none;
+  }
+  .info-track {
+    width: 100%;
+    animation: none;
+  }
+  .info-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .info-group[aria-hidden='true'] {
+    display: none;
+  }
+  .info a,
+  .info a:nth-child(2) {
+    width: 100%;
+    flex-basis: auto;
+    min-height: 0;
+    padding: 16px 0;
+  }
+  .info a + a {
+    border: 0;
+    border-top: 1px solid #ffffff36;
+  }
+  .line:has(canvas) .still {
+    opacity: 1;
+  }
+  .button:active,
+  .icon:active,
+  figure button:hover img,
+  .button:hover svg,
+  .text-link:hover svg {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
