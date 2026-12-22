@@ -1,0 +1,161 @@
+{
+  "metadatos": {
+    "marca": "MYOVA Fisioterapia",
+    "fecha_de_consulta": "2026-12-21",
+    "idioma": "es-MX",
+    "alcance": "Información pública localizada en Instagram, Google Maps (enlace proporcionado) y un directorio profesional público.",
+    "nota": "Los enlaces directos de Instagram y Google Maps no expusieron su contenido en la herramienta de consulta. Los campos no observables se dejan como null o se identifican como pendientes de verificación."
+  },
+  "identidad": {
+    "nombre_comercial": "Myova Fisioterapia",
+    "usuario_instagram": "@myova_fisioterapia",
+    "categoria": "Fisioterapia",
+    "descripcion_publica": "Consultorio de fisioterapia especializado en dolor crónico, readaptación y ejercicio para todas las edades.",
+    "posicionamiento_inferido": [
+      "Atención de fisioterapia para distintas edades",
+      "Manejo de dolor crónico",
+      "Readaptación y ejercicio funcional",
+      "Rehabilitación y prevención"
+    ],
+    "posicionamiento_inferido_nota": "Síntesis editorial basada en la descripción y servicios del directorio; no es un eslogan oficial."
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/myova_fisioterapia/",
+    "usuario": "myova_fisioterapia",
+    "nombre_visible": null,
+    "biografia": null,
+    "seguidores": null,
+    "seguidos": null,
+    "publicaciones": null,
+    "enlaces_de_contacto": [],
+    "historias_destacadas": [],
+    "temas_de_contenido": [],
+    "estado_de_consulta": "No fue posible leer el contenido público del perfil desde la herramienta; completar con revisión manual del perfil."
+  },
+  "servicios": {
+    "lista_publicada": [
+      "Valoración",
+      "Rehabilitación",
+      "Lesiones deportivas",
+      "Contracturas musculares",
+      "Prevención de lesiones",
+      "Corrección postural",
+      "Túnel del carpo",
+      "Masajes",
+      "Dolor crónico",
+      "Ejercicio funcional",
+      "Atención pre y postoperatoria",
+      "Atención del adulto mayor",
+      "Lumbalgia y escoliosis",
+      "Prevención de caídas",
+      "Prótesis y placas",
+      "Dolor de ciática"
+    ],
+    "especialidad_principal": "Fisioterapia",
+    "nota": "Servicios atribuidos al perfil de clínica en Doctoralia."
+  },
+  "ubicacion": {
+    "direccion_publicada": "Prolongación Libertad 640, Aguascalientes, Aguascalientes, 20050, México",
+    "direccion_texto_alternativo_directorio": "Prolongación Libertad 640, 640, Aguascalientes 20050",
+    "ciudad": "Aguascalientes",
+    "estado": "Aguascalientes",
+    "codigo_postal": "20050",
+    "google_maps_url_proporcionada": "https://share.google/KjRNRw3kNa3n4cc2K",
+    "coordenadas": null,
+    "horarios": null,
+    "telefono": null,
+    "estado_de_verificacion": "La ficha enlazada de Google Maps no fue accesible; dirección contrastada con Doctoralia."
+  },
+  "atencion_y_citas": {
+    "tipo_de_pago_indicado_por_directorio": "Sólo acepta pacientes privados",
+    "reserva_en_linea_en_doctoralia": "No disponible según el directorio consultado",
+    "canales_de_cita": [],
+    "precios": null,
+    "horarios": null
+  },
+  "reseñas_y_reputacion": {
+    "calificacion_google": null,
+    "cantidad_resenas_google": null,
+    "reseñas_textuales": [],
+    "estado": "No recuperadas; requieren consulta directa de la ficha de Google Maps."
+  },
+  "identidad_visual": {
+    "logo": {
+      "principal_svg": "assets/myova/logo.svg",
+      "variantes_svg": {
+        "horizontal": "assets/myova/logo-horizontal.svg",
+        "apilado": "assets/myova/logo-stacked.svg"
+      },
+      "descripcion": "Wordmark MYOVA sin la firma personal. El sujeto anatómico original se conserva como imagen raster transparente, ampliado y colocado delante de la O.",
+      "sujeto_raster": "assets/myova/subject-running.png"
+    },
+    "colores": {
+      "paleta_hex": [
+        "#72918A",
+        "#627F9E",
+        "#616B69",
+        "#91A7BA",
+        "#628076"
+      ],
+      "roles": {
+        "verde_grisaceo": "#72918A",
+        "azul_grisaceo": "#627F9E",
+        "gris_oliva": "#616B69",
+        "azul_claro": "#91A7BA",
+        "verde_oscuro": "#628076"
+      },
+      "estado": "Paleta aproximada reconstruida desde la referencia visual proporcionada por el usuario.",
+      "metodo_recomendado": "Confirmar los valores con el archivo original si se requiere coincidencia cromática exacta."
+    },
+    "tipografia": {
+      "familias": [],
+      "estado": "El wordmark está dibujado con trazados vectoriales; la familia tipográfica original no está identificada."
+    },
+    "estilo_fotografico": null,
+    "estilo_grafico": "Wordmark geométrico en tonos verde grisáceo y azul apagado, combinado con una ilustración anatómica de movimiento.",
+    "iconografia": "Sujeto anatómico corriendo, integrado sobre la O; el sujeto se mantiene como imagen raster.",
+    "tono_de_comunicacion": null,
+    "nota": "Assets visuales reconstruidos a partir de la referencia proporcionada por el usuario. Se retiró la firma personal del logo; el sujeto original se usa como raster transparente y el favicon conserva el mismo sujeto.",
+    "favicon": {
+      "svg": "assets/myova/favicon.svg",
+      "png_16": "assets/myova/favicon-16.png",
+      "png_32": "assets/myova/favicon-32.png",
+      "apple_touch_icon": "assets/myova/apple-touch-icon.png",
+      "icon_192": "assets/myova/icon-192.png",
+      "icon_512": "assets/myova/icon-512.png",
+      "imagen_base": "assets/myova/favicon-art.png",
+      "descripcion": "Composición circular del logo con el sujeto original, preparada para favicon."
+    }
+  },
+  "fuentes": [
+    {
+      "tipo": "Instagram",
+      "url": "https://www.instagram.com/myova_fisioterapia/",
+      "resultado": "URL proporcionada; contenido no accesible en esta consulta."
+    },
+    {
+      "tipo": "Google Maps",
+      "url": "https://share.google/KjRNRw3kNa3n4cc2K",
+      "resultado": "URL corta proporcionada; ficha no accesible en esta consulta."
+    },
+    {
+      "tipo": "Directorio profesional",
+      "nombre": "Doctoralia — Myova Fisioterapia",
+      "url": "https://www.doctoralia.com.mx/clinicas/myova-fisioterapia",
+      "datos_usados": [
+        "descripción",
+        "servicios",
+        "dirección",
+        "modalidad de atención",
+        "disponibilidad de reserva online"
+      ]
+    }
+  ],
+  "pendiente_de_completar": [
+    "Biografía y estadísticas actuales de Instagram",
+    "Publicaciones, reels, hashtags y temas recurrentes",
+    "Teléfono, horarios, calificación y reseñas de Google Maps",
+    "Coordenadas y enlace directo permanente de la ficha de Google Maps",
+    "Verificar la paleta aproximada frente al archivo de marca original, si se dispone de una fuente de mayor fidelidad."
+  ]
+}
