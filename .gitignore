@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.ssr/
+public/media/
+*.log
+.qa/
+.agents/
+skills-lock.json
