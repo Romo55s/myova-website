@@ -32,6 +32,16 @@ for (const width of [640, 960, 1440, 1920]) {
     .toFile(output + 'magda-' + width + '.webp')
 }
 const originals = 'design/references/'
+const clinicImages = 'assets/myova/consultorio/'
+for (const file of [
+  '06-fachada-hq.webp',
+  '06-letrero-zoom-hq.webp',
+  '07-consultorio-hq.webp',
+  '08-recepcion-hq.webp',
+  '09-espejo-hq.webp',
+]) {
+  await copyFile(clinicImages + file, output + file)
+}
 for (const file of await readdir(originals)) {
   const id = parseInt(file, 10)
   if (![2, 4, 6, 7, 8, 9].includes(id)) continue

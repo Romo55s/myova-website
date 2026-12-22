@@ -2046,6 +2046,22 @@ a > svg { transition: transform 180ms var(--ease); }
 }
 .bio .text-link:hover,
 .bio .text-link:focus-visible { color: #d5ebe1; }
+.lucide-arrow-up-right {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.1;
+}
+.button > .lucide-arrow-up-right,
+.info svg.lucide-arrow-up-right {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2.2;
+}
+.rb-header-action .button > .lucide-arrow-up-right {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
 @media (prefers-reduced-motion: reduce) {
   a,
   a::after,
