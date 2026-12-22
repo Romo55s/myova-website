@@ -6,27 +6,6 @@ import { clinic, contact } from '../data'
 import { Appointment } from './Shared'
 import { MorphLine } from './MorphLine'
 
-function Contours() {
-  return (
-    <svg
-      className="contours"
-      aria-hidden="true"
-      width="1600"
-      height="800"
-      viewBox="0 0 1600 800"
-      preserveAspectRatio="none"
-      fill="none"
-    >
-      {Array.from({ length: 23 }, (_, i) => (
-        <path
-          key={i}
-          d={`M-10 ${695 + i * 5} C390 ${880 + i * 2} 645 ${812 - i * 5} 876 ${552 + i * 6} S1390 ${-82 + i * 14} 1630 ${168 + i * 8}`}
-        />
-      ))}
-    </svg>
-  )
-}
-
 export function Hero() {
   const heroRef = useRef<HTMLElement | null>(null)
 
@@ -51,12 +30,6 @@ export function Hero() {
             { autoAlpha: 1, y: 0, duration: 0.7, ease: 'power3.out', immediateRender: false },
             0,
           )
-          .fromTo(
-            '.contours',
-            { opacity: 0 },
-            { opacity: 0.26, duration: 0.78, ease: 'power3.out', immediateRender: false },
-            0.09,
-          )
       }, hero)
 
       return () => context.revert()
@@ -68,7 +41,6 @@ export function Hero() {
   return (
     <>
       <section ref={heroRef} className="hero" aria-labelledby="headline">
-        <Contours />
         <div className="wrap hero-main">
           <div className="lead">
             <h1 id="headline" aria-label="¿Qué te gustaría volver a hacer?">
@@ -98,18 +70,6 @@ export function Hero() {
               sizes="(max-width:760px) 113vw, (max-width:1600px) 52vw, 900px"
               fetchPriority="high"
             />
-            <a className="note" href="#magda" aria-label="Conoce a LTF Magda Núñez">
-              LTF Magda Núñez
-              <svg
-                viewBox="0 0 100 60"
-                fill="none"
-                stroke="currentColor"
-                strokeLinecap="round"
-                aria-hidden="true"
-              >
-                <path d="M94 4Q87 47 10 45M27 32 8 45 26 55" />
-              </svg>
-            </a>
           </div>
         </div>
       </section>

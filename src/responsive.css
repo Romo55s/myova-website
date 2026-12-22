@@ -21,10 +21,6 @@
   .info a {
     padding-inline: 20px;
   }
-  .note {
-    right: -8%;
-    font-size: 2vw;
-  }
 }
 @media (max-width: 990px) {
   .features9-layout {
@@ -106,11 +102,6 @@
     height: 122%;
     top: 6%;
   }
-  .note {
-    top: 16%;
-    right: 0;
-    font-size: 2.25vw;
-  }
   .actions {
     gap: 14px;
     font-size: 0.86rem;
@@ -172,23 +163,6 @@
     width: 88%;
     left: 6%;
     bottom: -8%;
-  }
-  .note {
-    font-size: min(5vw, 25px);
-    right: 0;
-    top: 19%;
-    max-width: 29%;
-    text-align: center;
-  }
-  .note svg {
-    width: 48px;
-    margin: 4px 0 0 10px;
-  }
-  .contours {
-    height: 50%;
-    top: auto;
-    width: 155%;
-    left: -36%;
   }
   .info .wrap {
     display: flex;

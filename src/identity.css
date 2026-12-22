@@ -6,12 +6,6 @@
   font-weight: 200 900;
   font-display: swap;
 }
-@font-face {
-  font-family: Note;
-  src: url('@fontsource/caveat/files/caveat-latin-500-normal.woff2') format('woff2');
-  font-weight: 500;
-  font-display: swap;
-}
 :root {
   --paper: #ffffff;
   --ink: #183c35;
@@ -45,7 +39,6 @@ body {
 }
 .bar {
   background: #fff;
-  border-bottom: 1px solid var(--rule);
   justify-content: space-between;
   gap: 24px;
 }
@@ -121,17 +114,6 @@ em {
   margin-top: 36px;
   gap: 32px;
 }
-.contours {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  stroke: var(--logo-blue-light);
-  stroke-width: 0.8;
-  opacity: 0.26;
-  z-index: -2;
-  pointer-events: none;
-}
 .portrait {
   position: relative;
   align-self: stretch;
@@ -162,27 +144,6 @@ em {
   inset: -3%;
   border: 1px solid #80ab9b90;
   border-radius: 50%;
-}
-.note {
-  position: absolute;
-  width: 29%;
-  text-align: center;
-  right: 0;
-  top: 22%;
-  color: var(--accent);
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  font:
-    500 clamp(1.4rem, 2vw, 2.3rem)/1.04 Note,
-    cursive;
-  transform: rotate(-8deg);
-}
-.note svg {
-  width: 50%;
-  align-self: flex-start;
-  margin: 9px 0 0 -5%;
-  stroke-width: 1.9;
 }
 .info {
   background: #405d79;

@@ -6,7 +6,6 @@ La apertura sucede una vez. La navegación, las preguntas y los servicios se usa
 | --- | --- | --- | --- | --- |
 | Retrato | Protagonista | 0 | 700 ms | GSAP lo eleva 16 px y lo revela junto al texto |
 | Texto principal | Apoyo | 0 | 540 ms | GSAP revela el grupo desde 10 px |
-| Líneas de movimiento | Fondo | 90 ms | 780 ms | GSAP las hace aparecer juntas |
 | Segunda línea | Protagonista | 2100 ms | 720 ms | Text Morph, una ida y una vuelta |
 | Fotos y capítulos | Apoyo | Al entrar | 620 ms | 14 px una sola vez |
 | Servicios | Apoyo | Al entrar al viewport | 340–680 ms | Una secuencia GSAP: figura, pestañas, título, lista y acción. Una vez, sin fijar el scroll. |
