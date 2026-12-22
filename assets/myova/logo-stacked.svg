@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="title desc">
+  <title id="title">MYOVA — logo apilado</title>
+  <desc id="desc">Emblema circular con el sujeto original sobre el nombre MYOVA.</desc>
+  <circle cx="300" cy="105" r="96" fill="none" stroke="#616B69" stroke-width="9"/>
+  <image href="subject-running.png" x="209" y="29" width="182" height="151" preserveAspectRatio="none"/>
+  <g transform="translate(80,52) scale(.72)">
+    <path fill="#72918A" d="M24 348V239h20l32 40 32-40h20v109h-22v-70l-30 36-30-36v70z"/>
+    <path fill="#627F9E" d="M148 239h25l25 39 25-39h25l-39 59v50h-22v-50z"/>
+    <path fill="#616B69" fill-rule="evenodd" d="M314 235c34 0 58 24 58 58s-24 59-58 59-58-25-58-59 24-58 58-58zm0 20c-22 0-36 16-36 38s14 39 36 39 36-16 36-39-14-38-36-38z"/>
+    <path fill="#91A7BA" d="M379 239h25l31 74 31-74h25l-46 109h-20z"/>
+    <path fill="#628076" d="M490 348l46-109h21l44 109h-24l-9-23h-45l-9 23zm41-43h29l-14-38z"/>
+  </g>
+</svg>

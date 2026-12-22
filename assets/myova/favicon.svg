@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">MYOVA</title>
+  <desc id="desc">Favicon circular con el sujeto y el wordmark MYOVA.</desc>
+  <defs><clipPath id="round"><circle cx="256" cy="256" r="250"/></clipPath></defs>
+  <circle cx="256" cy="256" r="250" fill="#FFFFFF"/>
+  <image href="favicon-art.png" x="61" y="61" width="390" height="390" preserveAspectRatio="none" clip-path="url(#round)"/>
+</svg>
